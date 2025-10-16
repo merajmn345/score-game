@@ -1,0 +1,72 @@
+
+.board{
+  margin: 0 auto;
+  width:420px;
+  height: 302px;
+  border-radius: 8px;
+  background: linear-gradient( #e63946,#254E70);
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.container{
+  display: flex;
+  justify-content: space-around;
+  
+}
+h1{
+  color: #f48c06;
+  text-align: start;
+}
+
+
+.score-board{
+  width: 100px;
+  height: 100px;
+  background-color: #0D1B2A;
+  border-radius: 5px;
+  align-items: center;
+  font-size: 50px;
+  display: flex;
+  justify-content: center;
+  font-weight: 400;
+  color: #e63946;
+}
+
+.score-increment{
+  display: flex;
+  justify-content: space-around;
+  margin: 10px 5px;
+}
+
+.add_score{
+  width: 25px;
+  height: 25px;
+  background: #c1121f;
+  margin: 3px 3px;
+  display: flex;
+  justify-items: center;
+  align-items: center;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.btn{
+  margin: 5px 10px;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 5px;
+  margin:0 auto;
+}
+
+#reset-btn{
+  background-color: #e63946;
+  color: #f1faee;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.button-section{
+  margin: 0 auto;
+}

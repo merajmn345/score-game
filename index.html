@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Score Board</title>
+</head>
+<body>
+  <div class="board">
+    <div class="container">
+      <div class="home">
+        <h1>Home</h1>
+        <div class ="score-board" id="score-board-home">0</div>
+        <div class="score-increment">
+          <div class="add_score" id="home-one" onclick="addToHomeScore(1)">+1</div>
+          <div class="add_score" id="home-two" onclick="addToHomeScore(2)">+2</div>
+          <div class="add_score" id="home-five" onclick="addToHomeScore(5)">+5</div>
+        </div>
+      </div>
+      <div class="guest">
+        <h1>Guest</h1>
+        <div class ="score-board" id="score-board-guest">0</div>
+        <div class="score-increment">
+          <div class="add_score" id="guest-one" onclick="addToGuestScore(1)"><span class="plus">+</span>1</div>
+          <div class="add_score" id="guest-two" onclick="addToGuestScore(2)"><span class="plus">+</span>2</div>
+          <div class="add_score" id="guest-five"onclick="addToGuestScore(5)"><span class="plus">+</span>5</div>
+        </div>
+      </div>
+    </div>
+    <div class="button-section">  
+      <button class="btn" id="reset-btn" onclick="resetScore()">Reset Score</button>
+    </div>
+  </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
